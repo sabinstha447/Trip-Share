@@ -1,0 +1,6 @@
+@Trip_Share_HostAddress = http://localhost:5205
+
+GET {{Trip_Share_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
